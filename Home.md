@@ -4,7 +4,7 @@
 
 * Team
    * [Roles](https://github.com/Gennadios15/ADOPSE/wiki/Roles)
-   * Meetings
+   * [Meetings](https://github.com/Gennadios15/ADOPSE/tree/main/Meetings)
 
 * [Functional Requirements/Work Packages](https://docs.google.com/spreadsheets/d/1CuCctzC5JK8JhL0GcZFzlAV0G95-FA_f0QjySqceS8M/edit?fbclid=IwAR0TT9FvIr0Xnl2MTxlnIKXARCWENL0sWZEwIta9zTqssfLyDiyuIMS2oZk#gid=323800844)
 
