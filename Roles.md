@@ -9,7 +9,7 @@
      * [Πάντενας Κωνσταντίνος](https://github.com/acin4)
 
      Assistant: 
-     * Βαβατζιάνη Κατερίνα
+     * [Βαβατζιάνη Κατερίνα](https://github.com/cathv99)
      * [Βασιλόπουλος Ηρακλής](https://github.com/IraklisVas)
      * [Ντόστι Μάριος](https://github.com/mariossD)
 
