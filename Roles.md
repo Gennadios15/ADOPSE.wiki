@@ -11,7 +11,7 @@
      Assistant: 
      * Βαβατζιάνη Κατερίνα
      * [Βασιλόπουλος Ηρακλής](https://github.com/IraklisVas)
-     * Ντόστι Μάριος
+     * [Ντόστι Μάριος](https://github.com/mariossD)
 
 
 * Front-End Developers
