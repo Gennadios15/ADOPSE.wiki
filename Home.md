@@ -12,4 +12,4 @@
 
 * [Website URL](http://unicalendar.azurewebsites.net)
 
-*[Αξιολόγηση των πρωτοτύπων του Figma](https://drive.google.com/file/d/1st-5E4kt4wUnaGhSQ_uo04Emd1Xcd9SU/view?usp=sharing)
+* [Αξιολόγηση των πρωτοτύπων του Figma](https://drive.google.com/file/d/1st-5E4kt4wUnaGhSQ_uo04Emd1Xcd9SU/view?usp=sharing)
